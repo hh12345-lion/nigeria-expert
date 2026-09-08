@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { SITE_EMAIL } from "@/lib/constants";
+import { submitNetlifyForm } from "@/lib/submitNetlifyForm";
 
 const inputClass =
   "w-full min-w-0 border border-border bg-paper px-3 py-2.5 text-base text-ink placeholder:text-rule focus:border-hibiscus focus:outline-none focus:ring-1 focus:ring-hibiscus min-h-[44px]";
@@ -37,15 +38,39 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       });
-      if (res.ok) router.push("/thank-you");
-      else setStatus("error");
+      if (res.ok) {
+        try {
+          await submitNetlifyForm("contact", {
+            name: payload.fullName,
+            law_firm: payload.organisation,
+            email: payload.email,
+            deadline: payload.deadline,
+            summary: payload.summary,
+          });
+        } catch {
+          // Lead API already stored the enquiry; don't block the visitor.
+        }
+        router.push("/thank-you");
+      } else setStatus("error");
     } catch {
       setStatus("error");
     }
   }
 
   return (
-    <form onSubmit={handleSubmit} className={compact ? "min-w-0 space-y-4" : "min-w-0 space-y-5"}>
+    <form
+      name="contact"
+      method="POST"
+      action="/__forms.html"
+      onSubmit={handleSubmit}
+      className={compact ? "min-w-0 space-y-4" : "min-w-0 space-y-5"}
+    >
+      <input type="hidden" name="form-name" value="contact" />
+      <p className="hidden" aria-hidden="true">
+        <label>
+          Do not fill this out: <input name="bot-field" tabIndex={-1} autoComplete="off" />
+        </label>
+      </p>
       <div className="min-w-0">
         <label className={labelClass} htmlFor="name">
           Name *
