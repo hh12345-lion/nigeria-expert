@@ -1,6 +1,6 @@
 # Nigeria Expert Witness
 
-SEO-optimized lead-generation website for [nigeriaexpert.com](https://www.nigeriaexpert.com).
+SEO-optimized lead-generation website for [nigeriaexpert.com](https://nigeriaexpert.com).
 
 ## Stack
 

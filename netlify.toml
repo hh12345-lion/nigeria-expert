@@ -4,22 +4,23 @@
 [[plugins]]
   package = "@netlify/plugin-nextjs"
 
-# Single-hop canonical host (avoids redirect chains with middleware)
-[[redirects]]
-  from = "http://nigeriaexpert.com/*"
-  to = "https://www.nigeriaexpert.com/:splat"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "https://nigeriaexpert.com/*"
-  to = "https://www.nigeriaexpert.com/:splat"
-  status = 301
-  force = true
-
+# Canonical host: apex only. www and http variants 301 to https://nigeriaexpert.com
+# (Matches Netlify primary domain — www↔apex conflict caused ERR_TOO_MANY_REDIRECTS.)
 [[redirects]]
   from = "http://www.nigeriaexpert.com/*"
-  to = "https://www.nigeriaexpert.com/:splat"
+  to = "https://nigeriaexpert.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.nigeriaexpert.com/*"
+  to = "https://nigeriaexpert.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://nigeriaexpert.com/*"
+  to = "https://nigeriaexpert.com/:splat"
   status = 301
   force = true
 

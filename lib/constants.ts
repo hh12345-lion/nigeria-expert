@@ -1,4 +1,5 @@
-export const SITE_URL = "https://www.nigeriaexpert.com";
+/** Apex is the live canonical host — www redirects at the edge (see netlify.toml). */
+export const SITE_URL = "https://nigeriaexpert.com";
 export const SITE_NAME = "NigeriaExpert";
 export const SITE_EMAIL = "cases@nigeriaexpert.com";
 /** Site serves UK immigration practitioners only (FTT/UT, Legal Aid). */
