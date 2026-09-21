@@ -7,6 +7,7 @@ import { BrandLogo } from "@/components/brand/BrandLogo";
 const links = [
   { href: "/asylum-profiles", label: "Profiles" },
   { href: "/services", label: "Reports" },
+  { href: "/blog", label: "Blog" },
   { href: "/guides", label: "Guides" },
   { href: "/how-to-instruct", label: "How it works" },
 ] as const;

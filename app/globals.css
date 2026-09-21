@@ -107,3 +107,61 @@ h4,
 #mobile-nav-toggle:checked ~ .mobile-panel {
   display: block;
 }
+
+.blog-prose h2 {
+  margin-top: 2.25rem;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-syne), system-ui, sans-serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #1a1210;
+}
+
+.blog-prose h3 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-syne), system-ui, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #1a1210;
+}
+
+.blog-prose p {
+  margin-bottom: 1rem;
+  line-height: 1.75;
+  color: #5c534c;
+}
+
+.blog-prose ul,
+.blog-prose ol {
+  margin-bottom: 1rem;
+  padding-left: 1.4rem;
+  color: #5c534c;
+}
+
+.blog-prose ul {
+  list-style: disc;
+}
+
+.blog-prose ol {
+  list-style: decimal;
+}
+
+.blog-prose li {
+  margin-bottom: 0.35rem;
+  line-height: 1.7;
+}
+
+.blog-prose a {
+  color: #b91b43;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.blog-prose strong {
+  color: #1a1210;
+  font-weight: 600;
+}

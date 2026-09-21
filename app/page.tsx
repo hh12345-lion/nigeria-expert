@@ -139,12 +139,20 @@ export default function HomePage() {
                 IPOB, June 2025 SOGIESC, August 2024 actors of protection, and EUAA Country Guidance
                 Nigeria 2026 — applied to the appellant&apos;s facts.
               </p>
-              <Link
-                href="/cpin-country-guidance"
-                className="inline-flex min-h-[44px] items-center text-hibiscus hover:underline"
-              >
-                Nigeria CPIN index 2025–26
-              </Link>
+              <div className="flex flex-wrap gap-x-5 gap-y-2">
+                <Link
+                  href="/cpin-country-guidance"
+                  className="inline-flex min-h-[44px] items-center text-hibiscus hover:underline"
+                >
+                  Nigeria CPIN index 2025–26
+                </Link>
+                <Link
+                  href="/blog/nigeria-asylum-evidence-distinguishing-information-from-expert-opinion"
+                  className="inline-flex min-h-[44px] items-center text-hibiscus hover:underline"
+                >
+                  Country information vs expert opinion
+                </Link>
+              </div>
             </div>
           </div>
         </div>

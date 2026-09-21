@@ -16,6 +16,9 @@ export function Footer() {
           </a>
         </div>
         <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
+          <Link href="/blog" className="inline-flex min-h-[44px] items-center hover:text-paper">
+            Blog
+          </Link>
           <Link href="/privacy" className="inline-flex min-h-[44px] items-center hover:text-paper">
             Privacy
           </Link>
