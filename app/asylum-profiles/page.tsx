@@ -6,7 +6,7 @@ import { createMetadata } from "@/lib/metadata";
 import { asylumProfiles } from "@/data/asylum-profiles";
 
 export const metadata = createMetadata({
-  title: "Nigerian Asylum Profiles | Expert Witness Evidence UK",
+  title: "Nigerian Asylum Profiles | Expert Witness Evidence",
   description:
     "All major Nigerian asylum profiles covered by qualified expert witnesses: LGBTQ+, IPOB/Biafra, Boko Haram, FGM, trafficking, political persecution, and state protection.",
   path: "/asylum-profiles",
@@ -20,11 +20,11 @@ export default function AsylumProfilesPage() {
       <PageJsonLd breadcrumbs={crumbs} path="/asylum-profiles" />
       <PageShell
         title="Nigerian Asylum Profiles"
-        subtitle="Dedicated expert witness evidence for each major Nigerian asylum profile in UK immigration tribunals."
+        subtitle="Dedicated expert witness evidence for each major Nigerian asylum profile in immigration tribunals."
         breadcrumbs={crumbs}
       >
         <p className="mb-8 text-mute leading-relaxed">
-          Nigeria is one of the highest-volume asylum claim nationalities in the UK. Each profile below links to a
+          Each profile below links to a
           dedicated page with CPIN references, country guidance analysis, and profile-specific expert evidence
           guidance for solicitors and Legal Aid practitioners.
         </p>

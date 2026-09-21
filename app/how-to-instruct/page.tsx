@@ -5,7 +5,7 @@ import Link from "next/link";
 import { createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "How to Request a Nigeria Expert Report UK | Step-by-Step Guide",
+  title: "How to Request a Nigeria Expert | Step-by-Step Guide",
   description:
     "Step-by-step guide for UK solicitors on requesting a Nigeria country expert report for asylum appeals, Legal Aid cases, and immigration tribunal proceedings.",
   path: "/how-to-instruct",
@@ -57,7 +57,7 @@ export default function HowToInstructPage() {
       <PageJsonLd breadcrumbs={crumbs} path="/how-to-instruct" />
       <PageShell
         title="How to request a Nigeria expert report"
-        subtitle="Seven steps for UK immigration solicitors and Legal Aid practitioners."
+        subtitle="Seven steps for immigration solicitors and Legal Aid practitioners."
         breadcrumbs={crumbs}
       >
         <ol className="divide-y divide-border border-y border-border">

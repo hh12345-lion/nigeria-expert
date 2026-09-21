@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_URL } from "./constants";
 import { trimDescription, trimTitle } from "./seo/meta-limits";
 
-const OG_IMAGE_ALT = "NigeriaExpert - Nigeria Expert Witness Services UK";
+const OG_IMAGE_ALT = "NigeriaExpert — Nigeria country expert reports";
 
 export const OPEN_GRAPH_IMAGE = {
   url: `${SITE_URL}/opengraph-image`,

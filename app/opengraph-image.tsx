@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "NigeriaExpert - Nigeria Expert Witness Services UK";
+export const alt = "NigeriaExpert — Nigeria country expert reports";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -14,19 +14,21 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "flex-end",
-          backgroundColor: "#FFF8F1",
+          backgroundColor: "#FFF7EF",
           padding: 72,
-          borderLeft: "16px solid #C1124D",
+          borderLeft: "16px solid #B91B43",
         }}
       >
         <div
           style={{
             fontSize: 22,
-            color: "#A34A24",
+            color: "#B16E56",
             marginBottom: 16,
+            letterSpacing: "0.04em",
+            textTransform: "uppercase",
           }}
         >
-          UK Tribunals · Country evidence
+          Country expert evidence
         </div>
         <div
           style={{
@@ -48,7 +50,7 @@ export default function OpenGraphImage() {
             lineHeight: 1.35,
           }}
         >
-          Nigeria country expert reports for asylum &amp; immigration appeals
+          Nigeria country reports for asylum and immigration appeals
         </p>
       </div>
     ),

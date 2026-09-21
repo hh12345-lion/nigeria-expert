@@ -8,7 +8,7 @@ import { guides } from "@/data/guides";
 export const metadata = createMetadata({
   title: "Nigeria Asylum Solicitor Guides | Expert Evidence Resources",
   description:
-    "Solicitor guides on Nigeria CPINs, LGBTQ+ asylum, IPOB/Biafra, FGM, trafficking, and instructing Nigeria expert witnesses for UK immigration tribunals.",
+    "Solicitor guides on Nigeria CPINs, LGBTQ+ asylum, IPOB/Biafra, FGM, trafficking, and instructing Nigeria expert witnesses for immigration tribunals.",
   path: "/guides",
 });
 
@@ -20,7 +20,7 @@ export default function GuidesPage() {
       <PageJsonLd breadcrumbs={crumbs} path="/guides" />
       <PageShell
         title="Solicitor Guides: Nigeria Expert Evidence"
-        subtitle="Practical guides for UK immigration solicitors instructing Nigeria country expert witnesses."
+        subtitle="Practical guides for immigration solicitors instructing Nigeria country expert witnesses."
         breadcrumbs={crumbs}
       >
         <p className="mb-8 text-mute leading-relaxed">

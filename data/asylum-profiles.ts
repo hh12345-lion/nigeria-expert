@@ -15,10 +15,10 @@ export const asylumProfiles: AsylumProfile[] = [
   {
     slug: "lgbtq-asylum-nigeria",
     title: "LGBTQ+ Asylum Nigeria",
-    metaTitle: "LGBTQ+ Asylum Nigeria Expert Witness UK | SSMPA & SOGIESC CPIN",
+    metaTitle: "LGBTQ+ Asylum Nigeria Country Expert Reports | SSMPA & SOGIESC CPIN",
     metaDescription:
-      "LGBTQ+ asylum Nigeria expert witness for UK tribunals. SSMPA 2013, Sharia law, June 2025 SOGIESC CPIN, HJ (Iran) standard, and state protection analysis.",
-    h1: "LGBTQ+ Asylum Nigeria Expert Witness UK",
+      "LGBTQ+ asylum Nigeria expert witness for immigration tribunals. SSMPA 2013, Sharia law, June 2025 SOGIESC CPIN, HJ (Iran) standard, and state protection analysis.",
+    h1: "LGBTQ+ Asylum Nigeria Country Expert Reports",
     content: [
       "Nigeria's Same Sex Marriage (Prohibition) Act 2013 (SSMPA) criminalises same-sex relationships with up to 14 years imprisonment in southern states. In 12 northern states, Sharia law applies, carrying the death penalty for same-sex conduct. Social attitudes remain deeply hostile, and LGBTQ+ individuals face violence from family, community members, and vigilante groups as well as from state actors including police and the judicial system.",
       "The June 2025 updated Home Office CPIN on sexual orientation, gender identity and expression, and sex characteristics (SOGIESC) in Nigeria confirms that state protection is generally unavailable for LGBTQ+ individuals. Expert witnesses assess whether the appellant's specific profile creates a real risk that goes beyond the general CPIN position, applying the HJ (Iran) [2010] UKSC 31 standard on sexuality and the well-founded fear test under the Refugee Convention 1951.",
@@ -41,10 +41,10 @@ export const asylumProfiles: AsylumProfile[] = [
   {
     slug: "ipob-biafra",
     title: "IPOB & Biafra Separatists",
-    metaTitle: "IPOB & Biafra Expert Witness UK | April 2026 CPIN South-East Nigeria",
+    metaTitle: "IPOB & Biafra Country Expert Reports | April 2026 CPIN South-East Nigeria",
     metaDescription:
-      "IPOB and Biafra separatist expert witness for UK asylum tribunals. Proscription, arrest risk, UK diaspora activity, and April 2026 CPIN on separatist groups South-East.",
-    h1: "IPOB & Biafra Separatist Expert Witness UK",
+      "IPOB and Biafra separatist expert witness for UK asylum tribunals. Proscription, arrest risk, diaspora activity, and April 2026 CPIN on separatist groups South-East.",
+    h1: "IPOB & Biafra Separatist Country Expert Reports",
     content: [
       "The Indigenous People of Biafra (IPOB) was proscribed as a terrorist organisation by the Nigerian government in September 2017. Since proscription, members, supporters, and associates face real risk of arrest and detention by Nigerian security forces, including the Department of State Services (DSS) and the Nigerian Army. The April 2026 updated Home Office CPIN on separatist groups in South-East Nigeria confirms this risk and distinguishes between high-profile and low-profile membership.",
       "UK diaspora IPOB activity creates additional risk on return. The April 2026 CPIN confirms that individuals with no prior IPOB profile in Nigeria have been arrested at airports for expressing IPOB views, including those whose only connection to the movement is through UK-based demonstrations, online activity, or leadership roles. Expert witnesses assess whether the appellant's UK-based activity would bring them to the attention of Nigerian authorities.",
@@ -54,7 +54,7 @@ export const asylumProfiles: AsylumProfile[] = [
       {
         question: "What risk do IPOB members face on return to Nigeria?",
         answer:
-          "Since IPOB's proscription as a terrorist organisation in September 2017, members, supporters, and associates face real risk of arrest and detention by Nigerian security forces. The April 2026 updated CPIN on separatist groups in South-East Nigeria confirms this risk. Expert witnesses assess the individual's profile, including UK diaspora activity, against current conditions on the ground.",
+          "Since IPOB's proscription as a terrorist organisation in September 2017, members, supporters, and associates face real risk of arrest and detention by Nigerian security forces. The April 2026 updated CPIN on separatist groups in South-East Nigeria confirms this risk. Expert witnesses assess the individual's profile, including diaspora activity, against current conditions on the ground.",
       },
       {
         question: "Does UK-based IPOB activity create a risk on return?",
@@ -67,10 +67,10 @@ export const asylumProfiles: AsylumProfile[] = [
   {
     slug: "boko-haram-northeast",
     title: "Boko Haram & ISWAP North-East",
-    metaTitle: "Boko Haram & ISWAP Expert Witness UK | North-East Nigeria",
+    metaTitle: "Boko Haram & ISWAP Country Expert Reports | North-East Nigeria",
     metaDescription:
       "Boko Haram and ISWAP expert witness for UK asylum tribunals. North-East Nigeria security situation, subsidiary protection Article 15(c), and EUAA 2026 guidance.",
-    h1: "Boko Haram & ISWAP Expert Witness UK | North-East Nigeria",
+    h1: "Boko Haram & ISWAP Country Expert Reports | North-East Nigeria",
     content: [
       "Boko Haram and its splinter faction Islamic State West Africa Province (ISWAP) maintain operational presence across North-East Nigeria, including Borno, Yobe, and Adamawa states. As of 2025 to 2026, Boko Haram's JAS faction has launched major offensives against ISWAP, recapturing significant territory in the Lake Chad Basin islands. Both factions target groups not compliant with their ideology.",
       "Groups at risk include women in education or employment, LGBTQ+ individuals, Christians in affected areas, and those perceived as government collaborators. Subsidiary protection under Article 15(c) of the Qualification Directive may apply where there is a serious and individual threat by reason of indiscriminate violence. The EUAA 2026 country guidance confirms that state protection is generally unavailable in North-Eastern states where Boko Haram operates.",
@@ -93,10 +93,10 @@ export const asylumProfiles: AsylumProfile[] = [
   {
     slug: "fgm-gbv",
     title: "FGM & Gender-Based Violence",
-    metaTitle: "FGM Expert Witness UK | Nigeria Gender-Based Violence Asylum",
+    metaTitle: "FGM Country Expert Reports | Nigeria Gender-Based Violence Asylum",
     metaDescription:
       "FGM and gender-based violence expert witness for UK asylum tribunals. Nigeria prevalence, VAPP Act 2015, daughter-at-risk claims, and state protection analysis.",
-    h1: "FGM & Gender-Based Violence Expert Witness UK | Nigeria",
+    h1: "FGM & Gender-Based Violence Country Expert Reports | Nigeria",
     content: [
       "Nigeria has one of the highest absolute numbers of women and girls who have undergone female genital mutilation (FGM) globally, with significant variation by state and ethnic group. While FGM is prohibited under the Violence Against Persons (Prohibition) Act 2015 (VAPP Act), enforcement is inconsistent and state protection is generally inadequate in areas where FGM is practised.",
       "Expert witnesses provide community-specific and state-specific analysis of FGM risk and state protection availability. In daughter-at-risk claims, the expert assesses prevalence in the specific ethnic group and state, whether the extended family has indicated intent, whether state protection is realistically available, and whether internal relocation would provide sufficient protection.",
@@ -119,10 +119,10 @@ export const asylumProfiles: AsylumProfile[] = [
   {
     slug: "trafficking-juju",
     title: "Trafficking & Juju Rituals",
-    metaTitle: "Trafficking & Juju Ritual Expert Witness UK | Nigeria",
+    metaTitle: "Trafficking & Juju Ritual Country Expert Reports | Nigeria",
     metaDescription:
       "Trafficking and juju ritual expert witness for UK asylum tribunals. Edo State routes, NRM, debt bondage, reintegration risk, and state protection for victims.",
-    h1: "Trafficking & Juju Ritual Expert Witness UK | Nigeria",
+    h1: "Trafficking & Juju Ritual Country Expert Reports | Nigeria",
     content: [
       "Juju rituals are used by Nigerian trafficking networks, particularly those operating from Edo State and Benin City, to bind victims to their traffickers through fear of supernatural consequences for non-compliance or disclosure. Research confirms that juju rituals serve as a tool of enslavement but also provide a means of escape where the hold can be broken with appropriate cultural understanding.",
       "Expert witnesses explain the role of juju in the specific trafficking context of the appellant's case, including debt bondage mechanisms, the relationship between traffickers and spiritual practitioners, and how juju control affects credibility assessments and reintegration planning. Reports address trafficking routes, the National Referral Mechanism (NRM) in the UK, and the parallel protection framework in Nigeria.",
@@ -145,7 +145,7 @@ export const asylumProfiles: AsylumProfile[] = [
   {
     slug: "actors-of-protection",
     title: "Actors of Protection",
-    metaTitle: "Actors of Protection Nigeria Expert Witness UK | State Protection Analysis",
+    metaTitle: "Actors of Protection Nigeria Country Expert Reports | State Protection Analysis",
     metaDescription:
       "Actors of protection expert witness for Nigeria asylum cases. Nigerian Police Force, EFCC, August 2024 CPIN, geographic variation, and profile-specific analysis.",
     h1: "Actors of Protection in Nigeria: Expert Witness Analysis UK",
@@ -171,7 +171,7 @@ export const asylumProfiles: AsylumProfile[] = [
   {
     slug: "internal-relocation-lagos",
     title: "Internal Relocation Lagos & Abuja",
-    metaTitle: "Internal Relocation Nigeria Expert Witness UK | Lagos & Abuja Analysis",
+    metaTitle: "Internal Relocation Nigeria Country Expert Reports | Lagos & Abuja Analysis",
     metaDescription:
       "Internal relocation expert witness for Nigeria asylum cases. Lagos and Abuja feasibility, profile-specific analysis, unduly harsh test, and EUAA 2026 guidance.",
     h1: "Internal Relocation in Nigeria: Lagos & Abuja Expert Witness Analysis UK",
@@ -197,10 +197,10 @@ export const asylumProfiles: AsylumProfile[] = [
   {
     slug: "political-persecution",
     title: "Political Persecution",
-    metaTitle: "Political Persecution Nigeria Expert Witness UK | #EndSARS & Dissent",
+    metaTitle: "Political Persecution Nigeria Country Expert Reports | #EndSARS & Dissent",
     metaDescription:
       "Political persecution expert witness for Nigeria asylum cases. Journalists, human rights defenders, #EndSARS aftermath, regional tensions, and state protection.",
-    h1: "Political Persecution in Nigeria: Expert Witness UK",
+    h1: "Political Persecution in Nigeria: Country Expert Reports",
     content: [
       "Political persecution in Nigeria affects journalists, human rights defenders, political opposition figures, and activists. State violence against protesters, exemplified by the #EndSARS movement and its aftermath, and ongoing suppression of dissent create real risks for those with a political profile. Federal authorities target high-profile opponents while state-level political violence affects those involved in local political tensions.",
       "Expert witnesses assess the individual's specific political activities and profile against current country conditions, including any public statements, social media activity, membership of political organisations, and involvement in protests or human rights work. Reports address both national and regional dimensions of political persecution.",

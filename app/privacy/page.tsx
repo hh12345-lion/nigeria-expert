@@ -5,7 +5,7 @@ import { SITE_EMAIL } from "@/lib/constants";
 export const metadata = createMetadata({
   title: "Privacy Policy",
   description:
-    "How NigeriaExpert collects, uses, and protects personal data for UK immigration solicitors requesting Nigeria country expert reports. GDPR and UK data protection.",
+    "How NigeriaExpert collects, uses, and protects personal data for immigration solicitors requesting Nigeria country expert reports. GDPR and applicable data protection law.",
   path: "/privacy",
   noindex: true,
   follow: false,

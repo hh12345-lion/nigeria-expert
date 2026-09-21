@@ -88,7 +88,7 @@ export const guides: Guide[] = [
     slug: "ipob-biafra-expert-guide",
     metaTitle: "IPOB & Biafra Asylum Claims: Expert Evidence Guide",
     metaDescription:
-      "IPOB and Biafra asylum expert evidence guide. Proscription, arrest risk, UK diaspora activity, April 2026 CPIN, and profile assessment.",
+      "IPOB and Biafra asylum expert evidence guide. Proscription, arrest risk, diaspora activity, April 2026 CPIN, and profile assessment.",
     h1: "IPOB & Biafra Asylum Claims: Expert Evidence Guide",
     aboutServiceId: "ipob-biafra-risk",
     sections: [

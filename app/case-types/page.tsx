@@ -6,7 +6,7 @@ import { createMetadata } from "@/lib/metadata";
 import { caseTypes } from "@/data/case-types";
 
 export const metadata = createMetadata({
-  title: "Nigeria Asylum Case Types | Expert Witness UK",
+  title: "Nigeria Asylum Case Types | Country Expert Reports",
   description:
     "Nigeria expert witness evidence for FTT asylum appeals, Upper Tribunal, LGBTQ+ claims, FGM, trafficking, IPOB, deportation, and fresh claims.",
   path: "/case-types",
@@ -20,7 +20,7 @@ export default function CaseTypesPage() {
       <PageJsonLd breadcrumbs={crumbs} path="/case-types" />
       <PageShell
         title="Nigeria Asylum Case Types"
-        subtitle="Expert witness evidence for all major UK immigration tribunal proceedings involving Nigerian nationals."
+        subtitle="Expert witness evidence for all major immigration tribunal proceedings involving Nigerian nationals."
         breadcrumbs={crumbs}
       >
         <p className="mb-8 text-mute leading-relaxed">

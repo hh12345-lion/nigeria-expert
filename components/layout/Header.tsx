@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
+import { BrandLogo } from "@/components/brand/BrandLogo";
 
 const links = [
   { href: "/asylum-profiles", label: "Profiles" },
@@ -38,11 +39,8 @@ export function Header() {
       />
 
       <div className="header-bar mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-        <Link href="/" className="min-w-0">
-          <span className="font-display block text-lg font-semibold tracking-tight text-ink sm:text-xl">
-            NigeriaExpert
-          </span>
-          <span className="block text-[11px] text-mute">UK tribunal reports</span>
+        <Link href="/" className="min-w-0" onClick={closeMobileMenu}>
+          <BrandLogo variant="primary" size="sm" className="max-w-[9.5rem] sm:max-w-[11rem]" />
         </Link>
 
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Main">

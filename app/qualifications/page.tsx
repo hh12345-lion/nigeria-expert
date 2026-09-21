@@ -3,7 +3,7 @@ import { PageJsonLd } from "@/components/seo/PageJsonLd";
 import { createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "Nigeria Expert Witness Qualifications UK | Credentials & Standards",
+  title: "Nigeria Expert Witness | Credentials & Standards",
   description:
     "What qualifications should a Nigeria expert witness hold? Academic credentials, field research, language skills, CPIN knowledge, and Immigration Tribunal Practice Direction compliance.",
   path: "/qualifications",

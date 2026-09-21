@@ -26,11 +26,11 @@ export const services: Service[] = [
     navLabel: "Country Condition Reports",
     description:
       "Comprehensive Nigeria country condition reports for asylum appeals, covering state protection, internal relocation, and profile-specific risk analysis.",
-    metaTitle: "Nigeria Country Condition Reports UK | Asylum Expert Evidence",
+    metaTitle: "Nigeria Country Condition | Asylum Expert Evidence",
     metaDescription:
       "CPR Part 35 Nigeria country condition reports for UK asylum and immigration tribunals. State protection, internal relocation, and profile-specific analysis.",
     content: [
-      "Nigeria country condition reports provide the independent, authoritative evidence UK immigration tribunals require to assess risk on return, state protection, and internal relocation for Nigerian asylum claimants.",
+      "Nigeria country condition reports provide the independent, authoritative evidence immigration tribunals require to assess risk on return, state protection, and internal relocation for Nigerian asylum claimants.",
       "Reports address the specific factual matrix of each case, citing Home Office CPINs, EUAA Country Guidance Nigeria 2026, UNHCR sources, and field research. All reports comply with Immigration Tribunal Practice Direction paragraph 10.",
     ],
     relatedHref: "/asylum-profiles/actors-of-protection",
@@ -61,9 +61,9 @@ export const services: Service[] = [
     navLabel: "LGBTQ+ Asylum Reports",
     description:
       "Specialist reports on SSMPA 2013, Sharia law in northern states, June 2025 SOGIESC CPIN, social attitudes, and state protection.",
-    metaTitle: "LGBTQ+ Nigeria Asylum Expert Reports UK | SSMPA & SOGIESC CPIN",
+    metaTitle: "LGBTQ+ Nigeria Asylum Expert | SSMPA & SOGIESC CPIN",
     metaDescription:
-      "LGBTQ+ Nigeria asylum expert reports for UK tribunals. SSMPA 2013, June 2025 SOGIESC CPIN, HJ (Iran) standard, and internal relocation analysis.",
+      "LGBTQ+ Nigeria asylum expert reports for immigration tribunals. SSMPA 2013, June 2025 SOGIESC CPIN, HJ (Iran) standard, and internal relocation analysis.",
     content: [
       "LGBTQ+ asylum claims from Nigeria require specialist expert evidence on SSMPA 2013, Sharia law enforcement in northern states, social attitudes, and the June 2025 updated SOGIESC CPIN.",
       "Expert reports assess whether the appellant's specific profile creates a real risk beyond the general CPIN position, consistent with the HJ (Iran) [2010] standard.",
@@ -97,13 +97,13 @@ export const services: Service[] = [
     title: "IPOB/Biafra Risk Assessment",
     navLabel: "IPOB/Biafra Risk Assessment",
     description:
-      "Profile-specific risk assessment for IPOB members, supporters, and associates, including UK diaspora activity under the April 2026 CPIN.",
-    metaTitle: "IPOB Biafra Risk Assessment Expert Reports UK | April 2026 CPIN",
+      "Profile-specific risk assessment for IPOB members, supporters, and associates, including diaspora activity under the April 2026 CPIN.",
+    metaTitle: "IPOB Biafra Risk Assessment Expert | April 2026 CPIN",
     metaDescription:
-      "IPOB and Biafra risk assessment expert reports for UK tribunals. Proscription, arrest risk, UK diaspora activity, and April 2026 CPIN South-East Nigeria.",
+      "IPOB and Biafra risk assessment expert reports for immigration tribunals. Proscription, arrest risk, diaspora activity, and April 2026 CPIN South-East Nigeria.",
     content: [
       "IPOB was proscribed as a terrorist organisation in September 2017. The April 2026 updated CPIN on separatist groups in South-East Nigeria confirms arrest and detention risk for members, supporters, and associates.",
-      "Expert reports assess the individual's profile, including UK diaspora activity, against current enforcement patterns in Imo, Anambra, Abia, Enugu, and Ebonyi states.",
+      "Expert reports assess the individual's profile, including diaspora activity, against current enforcement patterns in Imo, Anambra, Abia, Enugu, and Ebonyi states.",
     ],
     relatedHref: "/asylum-profiles/ipob-biafra",
     methodology: [
@@ -135,7 +135,7 @@ export const services: Service[] = [
     navLabel: "FGM Expert Reports",
     description:
       "FGM prevalence analysis by state and ethnic group, VAPP Act 2015 enforcement, daughter-at-risk claims, and state protection assessment.",
-    metaTitle: "FGM Nigeria Expert Reports UK | Gender-Based Violence Evidence",
+    metaTitle: "FGM Nigeria Expert | Gender-Based Violence Evidence",
     metaDescription:
       "FGM Nigeria expert reports for UK asylum tribunals. Prevalence by state and ethnic group, VAPP Act, daughter-at-risk claims, and state protection.",
     content: [
@@ -171,9 +171,9 @@ export const services: Service[] = [
     navLabel: "Trafficking & Juju Reports",
     description:
       "Expert evidence on juju ritual control in trafficking networks, Edo State routes, NRM context, and reintegration risk.",
-    metaTitle: "Trafficking & Juju Nigeria Expert Reports UK | NRM Evidence",
+    metaTitle: "Trafficking & Juju Nigeria Expert | NRM Evidence",
     metaDescription:
-      "Trafficking and juju ritual expert reports for UK tribunals. Edo State routes, NRM context, reintegration risk, and state protection for victims.",
+      "Trafficking and juju ritual expert reports for immigration tribunals. Edo State routes, NRM context, reintegration risk, and state protection for victims.",
     content: [
       "Trafficking cases from Nigeria frequently involve juju ritual control, particularly from Edo State and Benin City networks. Expert witnesses explain the cultural and psychological mechanism tribunals need to assess credibility.",
       "Reports address re-trafficking risk, stigma, family rejection, and inadequate state protection for returned victims in high-trafficking areas.",
@@ -208,9 +208,9 @@ export const services: Service[] = [
     navLabel: "CPIN Challenge Reports",
     description:
       "Independent analysis challenging Home Office CPIN findings with field research and profile-specific assessment beyond generic CPIN positions.",
-    metaTitle: "Nigeria CPIN Challenge Expert Reports UK | Independent Analysis",
+    metaTitle: "Nigeria CPIN Challenge Expert | Independent Analysis",
     metaDescription:
-      "Challenge Home Office Nigeria CPIN findings with independent expert reports. Field research, updated evidence, and profile-specific analysis for UK tribunals.",
+      "Challenge Home Office Nigeria CPIN findings with independent expert reports. Field research, updated evidence, and profile-specific analysis for immigration tribunals.",
     content: [
       "CPIN challenge reports provide independent analysis where the Home Office CPIN position does not reflect the appellant's specific profile or where country conditions have materially changed.",
       "Common challenge areas include actors of protection (August 2024 CPIN), internal relocation to Lagos/Abuja, SOGIESC (June 2025 CPIN), and separatist groups (April 2026 CPIN).",
@@ -245,7 +245,7 @@ export const services: Service[] = [
     navLabel: "Internal Relocation Analysis",
     description:
       "Profile-specific analysis of internal relocation to Lagos, Abuja, and other cities, addressing safety and the unduly harsh test.",
-    metaTitle: "Nigeria Internal Relocation Expert Analysis UK | Lagos & Abuja",
+    metaTitle: "Nigeria Internal Relocation Expert | Lagos & Abuja",
     metaDescription:
       "Internal relocation expert analysis for Nigeria asylum cases. Lagos and Abuja feasibility, unduly harsh test, and EUAA 2026 guidance.",
     content: [
@@ -282,7 +282,7 @@ export const services: Service[] = [
     navLabel: "Oral Evidence",
     description:
       "Tribunal attendance and oral evidence for country guidance cases, Upper Tribunal proceedings, and directed expert attendance.",
-    metaTitle: "Nigeria Expert Witness Oral Evidence UK | Tribunal Attendance",
+    metaTitle: "Nigeria Expert Witness Oral | Tribunal Attendance",
     metaDescription:
       "Nigeria expert witness oral evidence and tribunal attendance for country guidance cases, Upper Tribunal proceedings, and directed expert evidence.",
     content: [

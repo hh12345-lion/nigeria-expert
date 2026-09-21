@@ -12,7 +12,7 @@ export function CookieSettingsButton({ className = "", variant = "footer" }: Pro
 
   const base =
     variant === "footer"
-      ? "inline-flex min-h-[44px] items-center text-sm text-mute hover:text-hibiscus focus:outline-none focus-visible:underline"
+      ? "inline-flex min-h-[44px] items-center text-sm text-inherit opacity-80 hover:opacity-100 focus:outline-none focus-visible:underline"
       : "inline-flex min-h-[44px] items-center text-sm font-medium text-hibiscus hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-hibiscus";
 
   return (

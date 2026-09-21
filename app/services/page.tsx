@@ -31,7 +31,7 @@ export default function ServicesPage() {
         breadcrumbs={crumbs}
       >
         <p className="mb-8 text-mute leading-relaxed">
-          NigeriaExpert provides eight specialist expert witness services for UK immigration solicitors, law firms, and
+          NigeriaExpert provides eight specialist expert witness services for immigration solicitors, law firms, and
           Legal Aid practitioners. All reports are prepared by qualified Nigeria country experts with current CPIN
           knowledge and field research experience.
         </p>

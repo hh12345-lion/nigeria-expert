@@ -28,11 +28,11 @@ export const viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Nigeria Expert Witness UK | Tribunal Country Reports",
+    default: "NigeriaExpert | Nigeria Country Expert Reports",
     template: "%s",
   },
   description:
-    "UK-only Nigeria expert witness service for immigration solicitors and Legal Aid practitioners. Country condition reports for FTT and Upper Tribunal asylum appeals.",
+    "Nigeria country expert reports for immigration solicitors and Legal Aid practitioners. Profile-specific evidence on LGBTQ+, IPOB, FGM, trafficking, and related asylum issues.",
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION,
     other: process.env.BING_SITE_VERIFICATION
@@ -46,6 +46,18 @@ export const metadata: Metadata = {
       "x-default": SITE_URL,
     },
   },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/icon-48.png", type: "image/png", sizes: "48x48" },
+      { url: "/icon-96.png", type: "image/png", sizes: "96x96" },
+      { url: "/icon.png", type: "image/png", sizes: "192x192" },
+      { url: "/icon-512.png", type: "image/png", sizes: "512x512" },
+      { url: "/brand/logomark.svg", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" }],
+    shortcut: "/favicon.ico",
+  },
   openGraph: {
     siteName: "NigeriaExpert",
     locale: "en_GB",
@@ -55,6 +67,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     images: [`${SITE_URL}/opengraph-image`],
+  },
+  other: {
+    "theme-color": "#B91B43",
   },
 };
 

@@ -70,12 +70,12 @@ export const caseTypes: CaseType[] = [
   {
     slug: "lgbtq-asylum-nigeria",
     title: "LGBTQ+ Asylum Nigeria Claims",
-    metaTitle: "LGBTQ+ Nigeria Asylum Expert Witness UK | SSMPA Expert Reports",
+    metaTitle: "LGBTQ+ Nigeria Asylum Country Expert Reports | SSMPA Expert Reports",
     metaDescription:
-      "LGBTQ+ Nigeria asylum expert witness for UK tribunals. SSMPA 2013, June 2025 SOGIESC CPIN, HJ (Iran) standard, and internal relocation analysis.",
+      "LGBTQ+ Nigeria asylum expert witness for immigration tribunals. SSMPA 2013, June 2025 SOGIESC CPIN, HJ (Iran) standard, and internal relocation analysis.",
     h1: "LGBTQ+ Asylum Claims from Nigeria: Expert Witness Evidence",
     content: [
-      "LGBTQ+ asylum claims from Nigeria are among the highest-volume sexuality-based claims in UK immigration tribunals. Nigeria's SSMPA 2013 criminalises same-sex relationships nationwide, with death penalty under Sharia law in 12 northern states.",
+      "LGBTQ+ asylum claims from Nigeria are among the highest-volume sexuality-based claims in immigration tribunals. Nigeria's SSMPA 2013 criminalises same-sex relationships nationwide, with death penalty under Sharia law in 12 northern states.",
       "Expert reports address criminalisation frameworks, enforcement practice, community and family violence, NGO protection availability, and internal relocation impossibility. Reports must be consistent with the HJ (Iran) [2010] UKSC 31 standard and the June 2025 updated SOGIESC CPIN.",
       "Country-specific expertise is essential. Expert witnesses must demonstrate current knowledge of Nigeria's legal framework, social attitudes, and the specific risk profile of the appellant.",
     ],
@@ -97,9 +97,9 @@ export const caseTypes: CaseType[] = [
   {
     slug: "fgm-asylum",
     title: "FGM Asylum Nigeria",
-    metaTitle: "FGM Nigeria Asylum Expert Witness UK | Expert Evidence Guide",
+    metaTitle: "FGM Nigeria Asylum Country Expert Reports | Expert Evidence Guide",
     metaDescription:
-      "FGM Nigeria asylum expert witness for UK tribunals. Prevalence analysis, daughter-at-risk claims, VAPP Act 2015, and state protection.",
+      "FGM Nigeria asylum expert witness for immigration tribunals. Prevalence analysis, daughter-at-risk claims, VAPP Act 2015, and state protection.",
     h1: "FGM Asylum Claims from Nigeria: Expert Witness Evidence",
     content: [
       "FGM asylum claims from Nigeria require expert evidence on prevalence by state and ethnic group, enforcement of the VAPP Act 2015, and state protection availability. Nigeria has one of the highest absolute numbers of FGM cases globally.",
@@ -124,9 +124,9 @@ export const caseTypes: CaseType[] = [
   {
     slug: "trafficking-nrm",
     title: "Trafficking & NRM Nigeria",
-    metaTitle: "Trafficking Nigeria Expert Witness UK | NRM & Juju Ritual Evidence",
+    metaTitle: "Trafficking Nigeria Country Expert Reports | NRM & Juju Ritual Evidence",
     metaDescription:
-      "Trafficking Nigeria expert witness for UK tribunals. NRM cases, juju ritual evidence, Edo State routes, reintegration risk, and state protection.",
+      "Trafficking Nigeria expert witness for immigration tribunals. NRM cases, juju ritual evidence, Edo State routes, reintegration risk, and state protection.",
     h1: "Trafficking & NRM Cases from Nigeria: Expert Witness Evidence",
     content: [
       "Trafficking cases from Nigeria frequently involve juju ritual control, particularly from Edo State and Benin City trafficking networks. Expert witnesses explain the role of juju in debt bondage and the cultural context tribunals need to assess credibility and reintegration risk.",
@@ -151,12 +151,12 @@ export const caseTypes: CaseType[] = [
   {
     slug: "ipob-biafra-asylum",
     title: "IPOB & Biafra Asylum",
-    metaTitle: "IPOB Biafra Asylum Expert Witness UK | April 2026 CPIN",
+    metaTitle: "IPOB Biafra Asylum Country Expert Reports | April 2026 CPIN",
     metaDescription:
-      "IPOB and Biafra asylum expert witness for UK tribunals. Proscription, arrest risk, UK diaspora activity, and April 2026 CPIN South-East Nigeria.",
+      "IPOB and Biafra asylum expert witness for immigration tribunals. Proscription, arrest risk, diaspora activity, and April 2026 CPIN South-East Nigeria.",
     h1: "IPOB & Biafra Asylum Claims: Expert Witness Evidence",
     content: [
-      "IPOB asylum claims have increased significantly following the April 2026 updated CPIN on separatist groups in South-East Nigeria. The CPIN confirms arrest and detention risk for members, supporters, and associates, including those whose only IPOB connection is UK diaspora activity.",
+      "IPOB asylum claims have increased significantly following the April 2026 updated CPIN on separatist groups in South-East Nigeria. The CPIN confirms arrest and detention risk for members, supporters, and associates, including those whose only IPOB connection is diaspora activity.",
       "Expert reports assess the individual's profile against current enforcement patterns in Imo, Anambra, Abia, Enugu, and Ebonyi states. Reports distinguish between high-profile and low-profile membership and address whether UK-based demonstrations or online activity would attract Nigerian authority attention.",
       "Reports cite the April 2026 CPIN, EUAA 2026 guidance, and field research on detention conditions and airport interception practices.",
     ],
@@ -178,9 +178,9 @@ export const caseTypes: CaseType[] = [
   {
     slug: "deportation-removal-nigeria",
     title: "Deportation & Removal Nigeria",
-    metaTitle: "Deportation Removal Nigeria Expert Witness UK | Risk on Return",
+    metaTitle: "Deportation Removal Nigeria Country Expert Reports | Risk on Return",
     metaDescription:
-      "Deportation and removal Nigeria expert witness for UK tribunals. Risk on return analysis, state protection, and interim relief evidence.",
+      "Deportation and removal Nigeria expert witness for immigration tribunals. Risk on return analysis, state protection, and interim relief evidence.",
     h1: "Deportation & Removal to Nigeria: Expert Witness Evidence",
     content: [
       "Deportation and removal cases require expert evidence on risk on return, state protection, and internal relocation for Nigerian nationals. This includes appeals against deportation orders, judicial review of removal directions, and interim relief applications.",
@@ -205,14 +205,14 @@ export const caseTypes: CaseType[] = [
   {
     slug: "fresh-claims-nigeria",
     title: "Fresh Claims Nigeria",
-    metaTitle: "Fresh Claims Nigeria Expert Witness UK | New Evidence Reports",
+    metaTitle: "Fresh Claims Nigeria Country Expert Reports | New Evidence Reports",
     metaDescription:
-      "Fresh claims Nigeria expert witness for UK immigration cases. New country evidence, updated CPIN analysis, and changed conditions reports.",
+      "Fresh claims Nigeria expert witness for immigration cases. New country evidence, updated CPIN analysis, and changed conditions reports.",
     h1: "Fresh Claims from Nigeria: Expert Witness Evidence",
     content: [
       "Fresh claims require evidence that conditions in Nigeria have changed or that new evidence exists which was not previously considered. With multiple CPIN updates in 2025 to 2026, fresh claim evidence often addresses material changes since the original decision.",
       "Expert witnesses identify what has changed since the previous decision, whether new CPINs or EUAA guidance affect the appellant's profile, and provide updated country condition analysis addressing the fresh claim threshold.",
-      "Common fresh claim triggers include updated CPINs (SOGIESC June 2025, separatist groups April 2026), changed security conditions in the North-East, and new evidence of UK diaspora activity attracting Nigerian authority attention.",
+      "Common fresh claim triggers include updated CPINs (SOGIESC June 2025, separatist groups April 2026), changed security conditions in the North-East, and new evidence of diaspora activity attracting Nigerian authority attention.",
     ],
     faqs: [
       {

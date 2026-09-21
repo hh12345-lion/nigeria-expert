@@ -38,13 +38,21 @@ export function breadcrumbSchema(
 
 export function organizationSchema() {
   return {
+    "@context": "https://schema.org",
     "@type": "Organization",
     "@id": `${SITE_URL}/#organization`,
     name: "NigeriaExpert",
+    legalName: "NigeriaExpert",
     url: SITE_URL,
     email: SITE_EMAIL,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/icon-512.png`,
+      width: 512,
+      height: 512,
+    },
+    image: `${SITE_URL}/brand/logo.png`,
     address: { "@type": "PostalAddress", addressCountry: "GB" },
-    areaServed: "United Kingdom",
     sameAs: [LINKEDIN_URL],
   };
 }
@@ -63,14 +71,17 @@ export function professionalServiceSchema() {
   return {
     "@type": "ProfessionalService",
     "@id": `${SITE_URL}/#professional-service`,
-    name: "Nigeria Expert Witness Services",
+    name: "NigeriaExpert country evidence",
     url: SITE_URL,
-    serviceType: "Nigeria Expert Witness",
+    serviceType: "Country expert witness reports",
     provider: { "@id": `${SITE_URL}/#organization` },
-    areaServed: "United Kingdom",
+    areaServed: {
+      "@type": "AdministrativeArea",
+      name: "Immigration and asylum tribunals",
+    },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Nigeria Expert Witness Services",
+      name: "NigeriaExpert services",
       itemListElement: services.map((name) => ({
         "@type": "Offer",
         itemOffered: { "@type": "Service", name },
@@ -118,7 +129,6 @@ export function serviceNode(id: string, name: string, description: string) {
     name,
     description,
     provider: { "@id": `${SITE_URL}/#organization` },
-    areaServed: "United Kingdom",
   };
 }
 
@@ -147,7 +157,15 @@ export function articleSchema(opts: {
     description: opts.description,
     url: `${SITE_URL}${opts.path}`,
     author: { "@id": `${SITE_URL}/#organization` },
-    publisher: { "@id": `${SITE_URL}/#organization` },
+    publisher: {
+      "@id": `${SITE_URL}/#organization`,
+      "@type": "Organization",
+      name: "NigeriaExpert",
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/icon-512.png`,
+      },
+    },
     ...(opts.aboutServiceId
       ? { about: { "@id": `${SITE_URL}/services#${opts.aboutServiceId}` } }
       : {}),

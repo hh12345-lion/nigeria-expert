@@ -30,7 +30,7 @@ const cpinFaqs = [
 ];
 
 export const metadata = createMetadata({
-  title: "Nigeria CPIN & Country Guidance 2025-2026 | UK Asylum Solicitor Guide",
+  title: "Nigeria CPIN & Country Guidance 2025-2026 | Asylum Solicitor Guide",
   description:
     "Current Home Office CPINs and EUAA country guidance on Nigeria for UK asylum practitioners: IPOB, LGBTQ+, FGM, Boko Haram, actors of protection, and internal relocation.",
   path: "/cpin-country-guidance",
@@ -64,7 +64,7 @@ export default function CpinCountryGuidancePage() {
         <p className="mt-4 text-mute leading-relaxed">
           This guide provides a quick reference to all current Nigeria CPINs, summarises the EUAA Country Guidance
           Nigeria 2026, and explains how expert reports relate to and may challenge CPIN findings. It is designed for
-          UK immigration solicitors, Legal Aid practitioners, and barristers instructing Nigeria country experts.
+          immigration solicitors, Legal Aid practitioners, and barristers instructing Nigeria country experts.
         </p>
 
         <h2 className="mt-10 text-xl font-bold text-ink">Current Nigeria CPINs: Quick Reference Table</h2>
@@ -132,7 +132,7 @@ export default function CpinCountryGuidancePage() {
           <h2 className="text-xl font-bold text-ink">EUAA Country Guidance Nigeria 2026</h2>
           <p className="mt-4 text-mute leading-relaxed">
             The European Union Agency for Asylum (EUAA) published Country Guidance Nigeria 2026 in March 2026. While
-            primarily intended for EU member states, UK tribunals may consider EUAA guidance alongside Home Office CPINs,
+            primarily intended for EU member states; tribunals may also consider EUAA guidance alongside Home Office CPINs,
             particularly where the guidance provides more recent or detailed analysis.
           </p>
           <p className="mt-4 text-mute leading-relaxed">
