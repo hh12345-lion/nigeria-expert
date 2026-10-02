@@ -62,9 +62,15 @@
   </url>
   <url>
     <loc>https://nigeriaexpert.com/blog</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-10-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://nigeriaexpert.com/blog/how-nigeria-experts-assess-regional-differences-evidence</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nigeriaexpert.com/blog/nigeria-asylum-evidence-distinguishing-information-from-expert-opinion</loc>
