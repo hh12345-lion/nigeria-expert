@@ -5,7 +5,7 @@ import { SITE_EMAIL } from "@/lib/constants";
 import { CATEGORY_META } from "@/lib/cookies/constants";
 
 export const metadata = createMetadata({
-  title: "Cookie Policy",
+  title: "Cookie Policy and Preferences",
   description:
     "How NigeriaExpert uses cookies and similar technologies, your choices under UK GDPR and ePrivacy, and how to manage preferences.",
   path: "/cookie-policy",

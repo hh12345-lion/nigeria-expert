@@ -2,7 +2,7 @@ import { PageShell } from "@/components/layout/PageShell";
 import { createMetadata } from "@/lib/metadata";
 
 export const metadata = createMetadata({
-  title: "Terms of Use",
+  title: "Website Terms of Use",
   description:
     "Terms of use for NigeriaExpert.com: scope of the expert witness referral service, solicitor responsibilities, and limitations for immigration tribunal work.",
   path: "/terms",

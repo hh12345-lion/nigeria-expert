@@ -6,7 +6,7 @@ import { getAllBlogPosts } from "@/lib/blog";
 import { SITE_URL } from "@/lib/constants";
 
 export const metadata = createMetadata({
-  title: "Blog | NigeriaExpert",
+  title: "Nigeria Asylum Evidence Blog | NigeriaExpert",
   description:
     "Articles for immigration solicitors on Nigeria country evidence, expert opinion, and instructing a Nigeria country expert.",
   path: "/blog",
@@ -93,6 +93,17 @@ export default function BlogIndexPage() {
               ))}
             </ul>
           )}
+        </div>
+      </section>
+      <section className="pb-16">
+        <div className="mx-auto max-w-3xl space-y-4 px-4 sm:px-6">
+          <h2 className="font-display text-2xl font-semibold">About these articles</h2>
+          <p className="leading-relaxed text-mute">
+            Written for solicitors, caseworkers and counsel handling Nigerian asylum and immigration matters. The articles explain how country evidence is weighed and where an expert report can add to published material. They are general guidance, not legal advice for a particular case.
+          </p>
+          <p className="leading-relaxed text-mute">
+            For an opinion on the facts of a particular case an expert report is needed, and the contact page explains what to send.
+          </p>
         </div>
       </section>
     </>

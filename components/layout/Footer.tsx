@@ -19,6 +19,10 @@ export function Footer() {
           <Link href="/blog" className="inline-flex min-h-[44px] items-center hover:text-paper">
             Blog
           </Link>
+          {/* Previously not linked from any page (only listed in the sitemap). */}
+          <Link href="/what-is-a-nigeria-expert-witness" className="inline-flex min-h-[44px] items-center hover:text-paper">
+            What is a Nigeria expert witness?
+          </Link>
           <Link href="/privacy" className="inline-flex min-h-[44px] items-center hover:text-paper">
             Privacy
           </Link>

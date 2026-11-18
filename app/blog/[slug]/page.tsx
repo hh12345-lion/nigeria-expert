@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { PageJsonLd } from "@/components/seo/PageJsonLd";
 import { createMetadata } from "@/lib/metadata";
-import { getBlogBySlug, getBlogSlugs } from "@/lib/blog";
+import { getBlogBySlug, getBlogSlugs, getAllBlogPosts } from "@/lib/blog";
 import { markdownToHtml } from "@/lib/markdown";
 import { SITE_URL } from "@/lib/constants";
 
@@ -50,6 +50,10 @@ export default async function BlogPostPage({ params }: PageProps) {
   const { slug } = await params;
   const post = getBlogBySlug(slug);
   if (!post) notFound();
+  // Cross-link posts so each has more than one internal link (previously only from /blog).
+  const morePosts = getAllBlogPosts()
+    .filter((p) => p.slug !== post.slug)
+    .slice(0, 3);
 
   const html = markdownToHtml(post.content);
   const url = `${SITE_URL}/blog/${post.slug}`;
@@ -118,6 +122,23 @@ export default async function BlogPostPage({ params }: PageProps) {
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-mute">{post.description}</p>
           <div className="blog-prose mt-10" dangerouslySetInnerHTML={{ __html: html }} />
+          {morePosts.length > 0 ? (
+            <nav aria-labelledby="more-from-blog" className="mt-12">
+              <h2 id="more-from-blog" className="text-lg font-semibold">
+                More from the blog
+              </h2>
+              <ul className="mt-4 space-y-3">
+                {morePosts.map((p) => (
+                  <li key={p.slug}>
+                    <Link href={`/blog/${p.slug}`} className="font-medium text-hibiscus hover:underline">
+                      {p.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          ) : null}
+
           <p className="mt-12 border-t border-border pt-8 text-sm">
             <Link href="/blog" className="font-medium text-hibiscus hover:underline">
               Back to the blog

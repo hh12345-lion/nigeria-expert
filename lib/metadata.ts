@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fitTitle } from "./fit";
 import { SITE_URL } from "./constants";
 import { trimDescription, trimTitle } from "./seo/meta-limits";
 
@@ -25,7 +26,8 @@ export function createMetadata({
   follow?: boolean;
 }): Metadata {
   const url = `${SITE_URL}${path}`;
-  const pageTitle = trimTitle(title);
+  // fitTitle adds the brand to titles under 30 characters, e.g. "Privacy Policy | NigeriaExpert".
+  const pageTitle = fitTitle(trimTitle(title));
   const pageDescription = trimDescription(description);
 
   return {
