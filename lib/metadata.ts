@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { fitTitle } from "./fit";
 import { SITE_URL } from "./constants";
-import { trimDescription, trimTitle } from "./seo/meta-limits";
+import { trimDescription } from "./seo/meta-limits";
 
 const OG_IMAGE_ALT = "NigeriaExpert — Nigeria country expert reports";
 
@@ -26,8 +26,10 @@ export function createMetadata({
   follow?: boolean;
 }): Metadata {
   const url = `${SITE_URL}${path}`;
-  // fitTitle adds the brand to titles under 30 characters, e.g. "Privacy Policy | NigeriaExpert".
-  const pageTitle = fitTitle(trimTitle(title));
+  // fitTitle shortens long titles at a natural break (a trailing "| …" segment or list item) and adds the
+  // brand to titles under 30 characters. Previously trimTitle cut at 59 characters and added "…":
+  // const pageTitle = trimTitle(title);
+  const pageTitle = fitTitle(title);
   const pageDescription = trimDescription(description);
 
   return {

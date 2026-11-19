@@ -1,4 +1,5 @@
 ---
+seoTitle: "Nigeria: Country Information vs Expert Opinion"
 title: "Nigeria Asylum Evidence: Distinguishing Country Information From Expert Opinion"
 description: "How solicitors can distinguish general Nigeria country information from specialist expert opinion when preparing asylum evidence."
 date: "2026-09-21"

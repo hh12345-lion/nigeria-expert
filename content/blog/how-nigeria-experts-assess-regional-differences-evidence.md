@@ -1,4 +1,5 @@
 ---
+seoTitle: "Regional Differences in Nigeria Asylum Evidence"
 title: "How Nigeria Country Experts Assess Regional Differences in Asylum Evidence"
 description: "How a Nigeria country expert considers regional differences in security, community structures, state protection and internal relocation when preparing asylum evidence."
 date: "2026-10-02"

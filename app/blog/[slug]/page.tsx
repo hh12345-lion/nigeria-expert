@@ -19,7 +19,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const post = getBlogBySlug(slug);
   if (!post) return {};
   const meta = createMetadata({
-    title: post.title,
+    // Shorter search title where the headline is too long to fit (the on-page headline is unchanged).
+    title: post.seoTitle ?? post.title,
     description: post.description,
     path: `/blog/${post.slug}`,
   });
@@ -123,8 +124,8 @@ export default async function BlogPostPage({ params }: PageProps) {
           <p className="mt-4 text-lg leading-relaxed text-mute">{post.description}</p>
           <div className="blog-prose mt-10" dangerouslySetInnerHTML={{ __html: html }} />
           {morePosts.length > 0 ? (
-            <nav aria-labelledby="more-from-blog" className="mt-12">
-              <h2 id="more-from-blog" className="text-lg font-semibold">
+            <nav aria-labelledby="more-from-blog" className="blog-prose mt-12">
+              <h2 id="more-from-blog">
                 More from the blog
               </h2>
               <ul className="mt-4 space-y-3">
