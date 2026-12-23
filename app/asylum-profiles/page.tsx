@@ -38,7 +38,7 @@ export default function AsylumProfilesPage() {
         <p className="mt-8 text-mute">
           Need guidance on current CPINs? See our{" "}
           <Link href="/cpin-country-guidance" className="font-semibold text-hibiscus hover:underline">
-            Nigeria CPIN & Country Guidance pillar page
+            list of current Nigeria CPINs
           </Link>
           .
         </p>

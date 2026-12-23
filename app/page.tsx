@@ -6,12 +6,13 @@ import { homepageGraph, websiteSchema } from "@/lib/schema";
 import { createMetadata } from "@/lib/metadata";
 import { SITE_SCOPE } from "@/lib/constants";
 import { asylumProfiles } from "@/data/asylum-profiles";
-import { services } from "@/data/services";
+import { reportListings } from "@/data/services";
 
 const featured = asylumProfiles.slice(0, 6);
 
 export const metadata = createMetadata({
-  title: "NigeriaExpert | Nigeria Country Expert Reports",
+  // Was "NigeriaExpert | Nigeria Country Expert Reports" until 23 Dec 2026.
+  title: "Nigeria Country Expert Reports for Asylum Appeals",
   description:
     "Nigeria country expert reports for immigration solicitors. Profile-specific evidence on LGBTQ+, IPOB, FGM, Boko Haram, trafficking, and related asylum issues.",
   path: "/",
@@ -41,8 +42,8 @@ export default function HomePage() {
               Nigeria country reports for asylum and immigration appeals
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-mute">
-              Independent expert evidence on SSMPA, IPOB, Boko Haram, FGM, trafficking, and protection
-              failures the CPIN does not resolve on the appellant&apos;s facts.
+              Independent expert evidence on LGBTQ+, IPOB, Boko Haram, FGM and trafficking claims, and on
+              the questions a Home Office CPIN leaves open on the appellant&apos;s facts.
             </p>
             <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-border pt-6">
               <div>
@@ -128,6 +129,7 @@ export default function HomePage() {
               Refusals turn on profile, not nationality
             </h2>
             <div className="mt-5 space-y-5 text-mute leading-relaxed">
+              {/* Replaced 23 Dec 2026:
               <p>
                 Home Office decisions often lean on generic CPIN positions that miss SSMPA
                 criminalisation, IPOB diaspora activity, North-East conflict exposure, FGM risk by
@@ -139,12 +141,23 @@ export default function HomePage() {
                 IPOB, June 2025 SOGIESC, August 2024 actors of protection, and EUAA Country Guidance
                 Nigeria 2026 — applied to the appellant&apos;s facts.
               </p>
+              */}
+              <p>
+                A Home Office note describes the general position. It cannot say how a particular person
+                would be treated: which IPOB faction they were linked to, what is usual in their family
+                and home area, or whether they still owe money to traffickers.
+              </p>
+              <p>
+                Reports for the First-tier Tribunal follow section 6 of its Practice Direction. They work
+                from the current Home Office notes, including trafficking of women (October 2026),
+                separatist groups (April 2026) and sexual orientation and gender identity (June 2025).
+              </p>
               <div className="flex flex-wrap gap-x-5 gap-y-2">
                 <Link
                   href="/cpin-country-guidance"
                   className="inline-flex min-h-[44px] items-center text-hibiscus hover:underline"
                 >
-                  Nigeria CPIN index 2025–26
+                  Current Nigeria CPINs
                 </Link>
                 <Link
                   href="/blog/nigeria-asylum-evidence-distinguishing-information-from-expert-opinion"
@@ -195,10 +208,10 @@ export default function HomePage() {
           <p className="text-sm text-clay">Reports</p>
           <h2 className="font-display mt-1 text-3xl font-semibold text-ink">What we deliver</h2>
           <ul className="mt-8 flex flex-wrap gap-3">
-            {services.map((s) => (
+            {reportListings.map((s) => (
               <li key={s.id}>
                 <Link
-                  href={`/services/${s.id}`}
+                  href={s.href}
                   className="inline-flex min-h-[44px] items-center border border-border bg-paper px-4 py-2 text-sm text-ink transition hover:border-hibiscus hover:text-hibiscus"
                 >
                   {s.navLabel}

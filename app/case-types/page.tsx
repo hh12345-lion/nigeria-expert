@@ -8,7 +8,7 @@ import { caseTypes } from "@/data/case-types";
 export const metadata = createMetadata({
   title: "Nigeria Asylum Case Types | Country Expert Reports",
   description:
-    "Nigeria expert witness evidence for FTT asylum appeals, Upper Tribunal, LGBTQ+ claims, FGM, trafficking, IPOB, deportation, and fresh claims.",
+    "Nigeria country expert evidence for First-tier Tribunal asylum appeals, Upper Tribunal proceedings, deportation and removal cases, and fresh claims.",
   path: "/case-types",
 });
 
@@ -23,10 +23,17 @@ export default function CaseTypesPage() {
         subtitle="Expert witness evidence for all major immigration tribunal proceedings involving Nigerian nationals."
         breadcrumbs={crumbs}
       >
+        {/* Replaced 23 Dec 2026:
         <p className="mb-8 text-mute leading-relaxed">
           NigeriaExpert provides qualified country expert witnesses for First-tier Tribunal appeals, Upper Tribunal
           proceedings, LGBTQ+ and FGM claims, trafficking and NRM cases, IPOB/Biafra asylum, deportation and removal,
           and fresh claims with updated CPIN evidence.
+        </p>
+        */}
+        <p className="mb-8 text-mute leading-relaxed">
+          These pages cover the stage a case has reached: a first appeal, the Upper Tribunal, deportation or removal, or
+          a fresh claim. For the subject of the claim, such as sexual orientation, IPOB, FGM or trafficking, see the
+          asylum profiles.
         </p>
         <CardGrid
           items={caseTypes.map((c) => ({

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PageShell } from "@/components/layout/PageShell";
 import { PageJsonLd } from "@/components/seo/PageJsonLd";
 import { createMetadata } from "@/lib/metadata";
@@ -25,7 +26,7 @@ export default function QualificationsPage() {
         <p className="mt-4 text-mute leading-relaxed">
           Language expertise in Hausa, Igbo, Yoruba, and/or Pidgin demonstrates the ability to assess conditions beyond
           English-language sources. Current knowledge of country conditions, including familiarity with all relevant
-          Nigeria CPINs and EUAA 2026 guidance, is required. Prior tribunal acceptance demonstrates evidential
+          Nigeria CPINs, is required. Prior tribunal acceptance demonstrates evidential
           reliability.
         </p>
 
@@ -42,6 +43,15 @@ export default function QualificationsPage() {
           Reports must address matters within the expert&apos;s expertise, cite verifiable sources, and distinguish
           fact from opinion. The expert must not express views on the credibility of the appellant or the ultimate
           legal conclusion on refugee status.
+        </p>
+
+        <p className="mt-4 text-mute leading-relaxed">
+          In the First-tier Tribunal these duties are set out in section 6 of the Practice Direction of 1 November 2024.
+          Our{" "}
+          <Link href="/guides/instructing-nigeria-expert" className="font-semibold text-hibiscus hover:underline">
+            guide to instructing an expert
+          </Link>{" "}
+          lists what a report must contain.
         </p>
 
         <h2 className="mt-10 text-xl font-bold text-ink">Red Flags</h2>

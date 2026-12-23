@@ -5,7 +5,7 @@ import { PageJsonLd } from "@/components/seo/PageJsonLd";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { createMetadata } from "@/lib/metadata";
 import { servicesPageGraph } from "@/lib/schema";
-import { services } from "@/data/services";
+import { reportListings } from "@/data/services";
 
 export const metadata = createMetadata({
   title: "Nigeria Expert Witness Services | Asylum & Immigration Tribunals",
@@ -22,12 +22,12 @@ export default function ServicesPage() {
       <PageJsonLd breadcrumbs={crumbs} path="/services" />
       <JsonLd
         data={servicesPageGraph(
-          services.map((s) => ({ id: s.id, name: s.title, description: s.description }))
+          reportListings.map((s) => ({ id: s.id, name: s.title, description: s.description, href: s.href }))
         )}
       />
       <PageShell
         title="Nigeria Expert Witness Services"
-        subtitle="CPR Part 35 and Immigration Tribunal Practice Direction compliant reports for all major Nigerian asylum profiles."
+        subtitle="Country reports that follow the tribunal's Practice Direction, for all the main types of Nigerian asylum claim."
         breadcrumbs={crumbs}
       >
         <p className="mb-8 text-mute leading-relaxed">
@@ -36,10 +36,10 @@ export default function ServicesPage() {
           knowledge and field research experience.
         </p>
         <CardGrid
-          items={services.map((s) => ({
+          items={reportListings.map((s) => ({
             title: s.title,
             description: s.description,
-            href: `/services/${s.id}`,
+            href: s.href,
           }))}
         />
         <p className="mt-8 text-mute">

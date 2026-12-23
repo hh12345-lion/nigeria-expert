@@ -30,7 +30,7 @@ const steps = [
   {
     n: 4,
     title: "Letter of Instruction",
-    body: "Provide a detailed letter of instruction specifying the expert's role, questions to address, hearing date, and funding arrangements. Reference relevant CPINs (SOGIESC June 2025, IPOB April 2026, actors of protection August 2024).",
+    body: "Provide a detailed letter of instruction specifying the expert's role, questions to address, hearing date, and funding arrangements. Name the Home Office notes the refusal relies on, and check they are still current.",
   },
   {
     n: 5,
@@ -80,7 +80,7 @@ export default function HowToInstructPage() {
           <Link href="/guides/instructing-nigeria-expert" className="font-semibold text-hibiscus hover:underline">
             solicitor guide
           </Link>{" "}
-          aligned with the Adam Pipe October 2025 requirements.
+          for what the tribunal&apos;s Practice Direction requires.
         </p>
 
         <RelatedLinks

@@ -121,11 +121,11 @@ export function websiteSchema() {
   };
 }
 
-export function serviceNode(id: string, name: string, description: string) {
+export function serviceNode(id: string, name: string, description: string, href = `/services/${id}`) {
   return {
     "@type": "Service",
     "@id": `${SITE_URL}/services#${id}`,
-    url: `${SITE_URL}/services/${id}`,
+    url: `${SITE_URL}${href}`,
     name,
     description,
     provider: { "@id": `${SITE_URL}/#organization` },
@@ -133,13 +133,13 @@ export function serviceNode(id: string, name: string, description: string) {
 }
 
 export function servicesPageGraph(
-  services: { id: string; name: string; description: string }[]
+  services: { id: string; name: string; description: string; href?: string }[]
 ) {
   return {
     "@context": "https://schema.org",
     "@graph": [
       organizationSchema(),
-      ...services.map((s) => serviceNode(s.id, s.name, s.description)),
+      ...services.map((s) => serviceNode(s.id, s.name, s.description, s.href)),
     ],
   };
 }

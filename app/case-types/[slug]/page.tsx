@@ -7,7 +7,7 @@ import { PageJsonLd } from "@/components/seo/PageJsonLd";
 import { createMetadata } from "@/lib/metadata";
 import { caseTypes, getCaseType } from "@/data/case-types";
 import { getAsylumProfile } from "@/data/asylum-profiles";
-import { getService } from "@/data/services";
+import { getReportListing } from "@/data/services";
 import { getCaseTypeRelatedLinks } from "@/data/related-links";
 
 export function generateStaticParams() {
@@ -57,10 +57,10 @@ export default async function CaseTypePage({ params }: { params: Promise<{ slug:
         <h3 className="mt-6 font-semibold text-ink">Related services</h3>
         <ul className="mt-2 space-y-1">
           {ct.relatedServices.map((id) => {
-            const service = getService(id);
+            const service = getReportListing(id);
             return (
               <li key={id}>
-                <Link href={`/services/${id}`} className="text-hibiscus hover:underline">
+                <Link href={service?.href ?? "/services"} className="text-hibiscus hover:underline">
                   {service?.title ?? id}
                 </Link>
               </li>

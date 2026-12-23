@@ -28,7 +28,8 @@ export const viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "NigeriaExpert | Nigeria Country Expert Reports",
+    // Was "NigeriaExpert | Nigeria Country Expert Reports" until 23 Dec 2026.
+    default: "Nigeria Country Expert Reports for Asylum Appeals",
     template: "%s",
   },
   description:

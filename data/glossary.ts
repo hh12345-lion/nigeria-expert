@@ -23,9 +23,10 @@ export const glossaryTerms: GlossaryTerm[] = [
     link: "/asylum-profiles/boko-haram-northeast",
   },
   {
-    term: "CPIN (Country Policy Information Note)",
+    // Was "CPIN (Country Policy Information Note)".
+    term: "CPIN (Country Policy and Information Note)",
     definition:
-      "Home Office country guidance documents setting out the UK government's position on country conditions for asylum decision-making.",
+      "A note the Home Office publishes for its own decision makers, giving its position on a type of claim and the country information behind it. It does not bind the tribunal.",
     link: "/cpin-country-guidance",
   },
   {
@@ -41,13 +42,15 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "FGM (Female Genital Mutilation)",
     definition:
-      "Partial or total removal of external female genitalia for non-medical reasons. Nigeria has among the highest absolute numbers of FGM cases globally.",
+      // "Partial or total removal of external female genitalia for non-medical reasons. Nigeria has among the highest absolute numbers of FGM cases globally.",
+      "Partial or total removal of external female genitalia for non-medical reasons. About a fifth of women in Nigeria have experienced it, according to 2018 survey figures quoted by the Home Office.",
     link: "/asylum-profiles/fgm-gbv",
   },
   {
     term: "HJ (Iran) [2010]",
     definition:
-      "Leading UK Supreme Court case establishing that asylum claims based on sexuality must be assessed without requiring the claimant to conceal their identity.",
+      // "Leading UK Supreme Court case establishing that asylum claims based on sexuality must be assessed without requiring the claimant to conceal their identity.",
+      "The UK Supreme Court decision, [2010] UKSC 31, that a gay person cannot be refused asylum because they could reasonably be expected to hide their sexuality. If they would live discreetly, the tribunal asks whether fear of persecution is a material reason.",
     link: "/asylum-profiles/lgbtq-asylum-nigeria",
   },
   {
@@ -63,7 +66,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Immigration Tribunal Practice Direction",
     definition:
-      "Rules governing procedure and evidence in the Immigration and Asylum Chamber, including paragraph 10 on expert evidence duties.",
+      // "Rules governing procedure and evidence in the Immigration and Asylum Chamber, including paragraph 10 on expert evidence duties.",
+      "The rules on how appeals are run in the Immigration and Asylum Chamber. In the First-tier Tribunal, expert evidence is covered by section 6 of the Practice Direction of 1 November 2024.",
     link: "/qualifications",
   },
   {
@@ -99,7 +103,8 @@ export const glossaryTerms: GlossaryTerm[] = [
     term: "NRM (National Referral Mechanism)",
     definition:
       "The UK's framework for identifying and supporting victims of modern slavery and human trafficking.",
-    link: "/case-types/trafficking-nrm",
+    // link: "/case-types/trafficking-nrm",
+    link: "/asylum-profiles/trafficking-juju",
   },
   {
     term: "Non-State Actor Persecution",
@@ -119,7 +124,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "SSMPA (Same Sex Marriage Prohibition Act 2013)",
     definition:
-      "Nigerian law criminalising same-sex relationships with up to 14 years imprisonment, with death penalty under Sharia in northern states.",
+      // "Nigerian law criminalising same-sex relationships with up to 14 years imprisonment, with death penalty under Sharia in northern states.",
+      "A Nigerian law in force since 2014 that bans same-sex marriage and civil unions, the registration of gay clubs and organisations, and public displays of same-sex affection. Same-sex sexual acts are criminalised separately, under the Criminal Code, the Penal Code and, for Muslims in 12 northern states, sharia law.",
     link: "/asylum-profiles/lgbtq-asylum-nigeria",
   },
   {
@@ -131,7 +137,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Subsidiary Protection (Article 15c)",
     definition:
-      "Protection for persons facing a real risk of serious harm due to indiscriminate violence in situations of international or internal armed conflict.",
+      // "Protection for persons facing a real risk of serious harm due to indiscriminate violence in situations of international or internal armed conflict.",
+      "The European Union term for protection from serious harm, including indiscriminate violence in an armed conflict. In the UK the equivalent is humanitarian protection, under paragraphs 339C and 339CA of the Immigration Rules.",
     link: "/asylum-profiles/boko-haram-northeast",
   },
   {
@@ -154,7 +161,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "VAPP Act 2015",
     definition:
-      "Violence Against Persons (Prohibition) Act 2015, which prohibits FGM and other forms of gender-based violence in Nigeria.",
+      // "Violence Against Persons (Prohibition) Act 2015, which prohibits FGM and other forms of gender-based violence in Nigeria.",
+      "Violence Against Persons (Prohibition) Act 2015, a federal law that makes FGM and other gender-based violence a crime. It applies in the Federal Capital Territory, and each state has to pass its own version.",
     link: "/asylum-profiles/fgm-gbv",
   },
   {
@@ -165,7 +173,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "EUAA (European Union Agency for Asylum)",
     definition:
-      "EU agency publishing country guidance used alongside Home Office CPINs in UK asylum analysis. EUAA Country Guidance Nigeria 2026 published March 2026.",
+      // "EU agency publishing country guidance used alongside Home Office CPINs in UK asylum analysis. EUAA Country Guidance Nigeria 2026 published March 2026.",
+      "The European Union agency that publishes country guidance for member states. Its guidance on Nigeria was updated in March 2026. It does not bind UK tribunals.",
     link: "/cpin-country-guidance",
   },
   {

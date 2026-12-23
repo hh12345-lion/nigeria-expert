@@ -23,7 +23,7 @@ export default function GlossaryPage() {
       <PageJsonLd breadcrumbs={crumbs} faqs={faqItems} path="/glossary" />
       <PageShell
         title="Nigeria Expert Witness & Asylum Law Glossary"
-        subtitle="30 definition-first terms for immigration practitioners."
+        subtitle="Plain definitions for immigration practitioners."
         breadcrumbs={crumbs}
       >
         <GlossarySearch terms={glossaryTerms} />

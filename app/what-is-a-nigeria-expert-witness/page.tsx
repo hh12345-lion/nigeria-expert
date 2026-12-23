@@ -33,21 +33,28 @@ export default function WhatIsPage() {
         <p className="mt-4 text-mute leading-relaxed">
           Expert evidence is essential
           where Home Office refusals rely on generic CPIN positions that do not reflect the appellant&apos;s specific
-          profile, whether LGBTQ+ persecution under SSMPA, IPOB separatist claims, Boko Haram risk, FGM,
+          profile, whether the claim concerns sexual orientation, IPOB, Boko Haram, FGM,
           trafficking with juju rituals, or political persecution.
         </p>
+        {/* Replaced 23 Dec 2026:
         <p className="mt-4 text-mute leading-relaxed">
           Expert reports must comply with Immigration Tribunal Practice Direction paragraph 10 and the Expert Reports
           in the Immigration Tribunal guide (October 2025) by Adam Pipe of No.8 Chambers. The expert&apos;s paramount
           duty is to the tribunal, not to the instructing solicitor or the appellant.
         </p>
+        */}
+        <p className="mt-4 text-mute leading-relaxed">
+          Expert reports for the First-tier Tribunal must follow section 6 of its Practice Direction, which took effect
+          on 1 November 2024. The expert&apos;s paramount duty is to the tribunal, not to the instructing solicitor or the
+          appellant.
+        </p>
 
         <h2 className="mt-10 text-xl font-bold text-ink">What Does a Nigeria Expert Report Cover?</h2>
         <ul className="mt-4 list-disc space-y-2 pl-6 text-mute">
           <li>Profile-specific risk assessment against current country conditions</li>
-          <li>State protection analysis citing the August 2024 actors of protection CPIN</li>
+          <li>State protection, including the August 2024 Home Office note on actors of protection</li>
           <li>Internal relocation feasibility for Lagos, Abuja, and other cities</li>
-          <li>Current CPIN and EUAA 2026 guidance analysis relevant to the claim</li>
+          <li>How the current Home Office notes apply to the claim</li>
           <li>Source citations to OSCOLA standards and field research</li>
         </ul>
 
