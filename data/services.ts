@@ -33,7 +33,7 @@ export const services: Service[] = [
     content: [
       "Nigeria country condition reports provide the independent, authoritative evidence immigration tribunals require to assess risk on return, state protection, and internal relocation for Nigerian asylum claimants.",
       // "Reports address the specific factual matrix of each case, citing Home Office CPINs, EUAA Country Guidance Nigeria 2026, UNHCR sources, and field research. All reports comply with Immigration Tribunal Practice Direction paragraph 10.",
-      "Each report addresses the facts of the case and cites its sources, including the current Home Office notes. Reports for the First-tier Tribunal follow section 6 of its Practice Direction of 1 November 2024.",
+      "Each report addresses the facts of the case and cites its sources, including the current Home Office notes. Reports for the First-tier Tribunal follow section 9 of its Practice Direction of 1 November 2024.",
     ],
     relatedHref: "/asylum-profiles/actors-of-protection",
     methodology: [

@@ -46,7 +46,7 @@ export default function QualificationsPage() {
         </p>
 
         <p className="mt-4 text-mute leading-relaxed">
-          In the First-tier Tribunal these duties are set out in section 6 of the Practice Direction of 1 November 2024.
+          In the First-tier Tribunal these duties are set out in section 9 of the Practice Direction of 1 November 2024.
           Our{" "}
           <Link href="/guides/instructing-nigeria-expert" className="font-semibold text-hibiscus hover:underline">
             guide to instructing an expert

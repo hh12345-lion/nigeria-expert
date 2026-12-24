@@ -67,7 +67,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     term: "Immigration Tribunal Practice Direction",
     definition:
       // "Rules governing procedure and evidence in the Immigration and Asylum Chamber, including paragraph 10 on expert evidence duties.",
-      "The rules on how appeals are run in the Immigration and Asylum Chamber. In the First-tier Tribunal, expert evidence is covered by section 6 of the Practice Direction of 1 November 2024.",
+      "The rules on how appeals are run in the Immigration and Asylum Chamber. In the First-tier Tribunal, expert evidence is covered by section 9 of the Practice Direction of 1 November 2024.",
     link: "/qualifications",
   },
   {

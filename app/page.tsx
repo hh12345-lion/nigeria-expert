@@ -148,7 +148,7 @@ export default function HomePage() {
                 and home area, or whether they still owe money to traffickers.
               </p>
               <p>
-                Reports for the First-tier Tribunal follow section 6 of its Practice Direction. They work
+                Reports for the First-tier Tribunal follow section 9 of its Practice Direction. They work
                 from the current Home Office notes, including trafficking of women (October 2026),
                 separatist groups (April 2026) and sexual orientation and gender identity (June 2025).
               </p>

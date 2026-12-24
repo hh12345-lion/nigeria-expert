@@ -44,7 +44,7 @@ export default function WhatIsPage() {
         </p>
         */}
         <p className="mt-4 text-mute leading-relaxed">
-          Expert reports for the First-tier Tribunal must follow section 6 of its Practice Direction, which took effect
+          Expert reports for the First-tier Tribunal must follow section 9 of its Practice Direction, which took effect
           on 1 November 2024. The expert&apos;s paramount duty is to the tribunal, not to the instructing solicitor or the
           appellant.
         </p>
